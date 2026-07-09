@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "architect-core",
+  "version": "1.0.0",
+  "name": "Architect Core",
+  "description": "Project-agnostic architect workspace for engineering memory, reports, handoffs, and lifecycle records.",
+  "kind": "complete-template",
+  "category": "core",
+  "installsAs": "architect",
+  "sourceRoot": "files/architect",
+  "status": "stable",
+  "compatibleInstaller": ">=1.0.0",
+  "extends": null,
+  "overlays": [],
+  "requiredFiles": [
+    "README.md",
+    "PROJECT.md",
+    "ASSIGNMENT.md",
+    "HANDOFF.md",
+    "reports/SKILL.md",
+    "reports/reports.registry.json"
+  ],
+  "terminalFolders": [
+    "resolved",
+    "discontinued",
+    "archived"
+  ],
+  "notes": [
+    "Install this template into a target repository as architect/."
+  ]
+}

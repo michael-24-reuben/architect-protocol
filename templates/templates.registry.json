@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-07-09T00:00:00-04:00",
+  "templates": [
+    {
+      "id": "architect-core",
+      "version": "1.0.0",
+      "path": "templates/core/architect-v1.0",
+      "kind": "complete-template",
+      "status": "stable",
+      "default": true,
+      "installsAs": "architect"
+    },
+    {
+      "id": "architect-code-reviewer",
+      "version": "1.0.0",
+      "path": "templates/roles/code-reviewer-v1.0",
+      "kind": "overlay",
+      "status": "stable",
+      "default": false,
+      "installsAs": "architect"
+    }
+  ]
+}
